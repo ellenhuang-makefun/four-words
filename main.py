@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Twelve of us sat down ",
-    "to Christmas dinner. ",
-    "'I invited your ex; ",
-    "he's carving the turkey.'",
+    "Mum set an extra place ",
+    "at Sunday lunch. ",
+    "'Your father's alive; ",
+    "he lives two streets away.'",
 ]
 
 
