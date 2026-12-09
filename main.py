@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "My brother tapped ",
-    "the goldfish bowl. ",
-    "'Yours died in June; ",
-    "this one cost four pounds.'",
+    "At Dad's sixtieth, ",
+    "he whistled for Biscuit. ",
+    "'He died in March; ",
+    "this one only answers to cheese.'",
 ]
 
 
