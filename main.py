@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Dad spread ",
-    "Mum's homemade jam. ",
-    "'It's from Aldi; ",
-    "she decants it on Sundays.'",
+    "Mum asked why ",
+    "the kitchen looked spotless. ",
+    "'I hid it all; ",
+    "the oven is full.'",
 ]
 
 
