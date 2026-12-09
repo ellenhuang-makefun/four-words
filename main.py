@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Dad called himself ",
-    "low-maintenance. ",
-    "'Mum packs your snacks ",
-    "and opinions.'",
+    "My sister said ",
+    "she was over him. ",
+    "'You drove past his house; ",
+    "twice before breakfast.'",
 ]
 
 
