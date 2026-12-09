@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Book club, eight of us, ",
-    "nobody past chapter four. ",
-    "'The vicar did it. ",
-    "Sorry, I thought you'd all finished—'",
+    "Choir rehearsal, conductor ",
+    "stopped us mid-chord. ",
+    "'That flat note's mine. ",
+    "You've all been tuning to me since March.'",
 ]
 
 
