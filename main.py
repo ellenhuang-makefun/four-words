@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Choir rehearsal, conductor ",
-    "stopped us mid-chord. ",
-    "'That flat note's mine. ",
-    "You've all been tuning to me since March.'",
+    "Parents came home ",
+    "at nine. ",
+    "'Kids are asleep already. ",
+    "They tucked me in at eight.'",
 ]
 
 
