@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "At Dad's sixtieth, ",
-    "he whistled for Biscuit. ",
-    "'He died in March; ",
-    "this one only answers to cheese.'",
+    "Dad spread ",
+    "Mum's homemade jam. ",
+    "'It's from Aldi; ",
+    "she decants it on Sundays.'",
 ]
 
 
