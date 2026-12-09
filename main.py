@@ -1,10 +1,10 @@
 import os
 
 PARTS = [
-    "Mum set an extra place ",
-    "at Sunday lunch. ",
-    "'Your father's alive; ",
-    "he lives two streets away.'",
+    "My brother tapped ",
+    "the goldfish bowl. ",
+    "'Yours died in June; ",
+    "this one cost four pounds.'",
 ]
 
 
